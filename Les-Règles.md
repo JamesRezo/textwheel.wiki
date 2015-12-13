@@ -112,6 +112,7 @@ cela vaut aussi pour is_callback, évidement. D'ailleurs, une règle avec la pro
 ### les sous-règles (ou subwheels)
 
 Il y a 2 notions a prendre en compte.
+
 1. subwheels. Une propriété `is_wheel` d'une règle transforme le tableau de <replace>, qu'il soit défini en tant que tel ou issu du chargement d'un autre fichier yaml, en ensemble de règles (ruleset). C'est récursif.
 2. ruleset. Au chargement d'un fichier yaml dans lequel on trouve plusieurs définitions de règle de même niveau, on en fait des règles qui seront appliquées successivement.
 
