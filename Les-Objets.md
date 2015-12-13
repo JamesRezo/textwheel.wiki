@@ -19,8 +19,6 @@ Le répertoire `engine/` contient 3 fichiers définissant des classes
 
 **TextWheelDebug** permet d'afficher des données de profilage de l'exécution de règles à tester.
 
-* La dépendance à SPIP est encore forte : chacun de ces 3 fichiers commence par ```php
-if (!defined('_ECRIRE_INC_VERSION')) return;
-```: Si SPIP n'est pas présent, aucune classe n'est déclarée.
+* La dépendance à SPIP est encore forte : chacun de ces 3 fichiers commence par ```if (!defined('_ECRIRE_INC_VERSION')) return;```: Si SPIP n'est pas présent, aucune classe n'est déclarée.
 * Le profilage appelle la fonction `spip_htmlspecialchars($r)`
 * Le parsing yaml passe par l'appel une implémentation SPIP 
