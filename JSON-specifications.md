@@ -96,7 +96,7 @@
         },{
           "subname2": {
             "match": "/still a pattern/",
-            "replace": "str_rot13"
+            "replace": "str_rot13",
             "is_callback": true
           }
         }],
